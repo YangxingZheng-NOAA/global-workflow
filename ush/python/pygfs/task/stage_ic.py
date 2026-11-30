@@ -84,8 +84,6 @@ class Stage(Task):
                 config_vars['START_ICE_FROM_ANA'] = True
             if self.task_config.get("ICE_FROM_ANA", False):
                 config_vars['START_ICE_FROM_ANA'] = True
-            if self.task_config.get("ICE_FROM_ANA", False):
-                config_vars['START_ICE_FROM_ANA'] = True
 
         return config_vars
 
